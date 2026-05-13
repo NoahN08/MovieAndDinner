@@ -45,6 +45,129 @@ h1 {
   font-size: 1.1rem;
 }
 
+.controls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.select-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #f6f6ff;
+  font-size: 0.95rem;
+}
+
+.select-label select {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: #1a1e2c;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.secondary-btn {
+  background: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #1a1e2c;
+  border-radius: 3rem;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-weight: 700;
+}
+
+.secondary-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.secondary-btn:disabled {
+  opacity: 0.65;
+}
+
+.saved-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.saved-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.saved-header h2 {
+  margin: 0;
+  color: white;
+}
+
+.saved-header span {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.saved-empty {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.saved-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.saved-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 1rem;
+}
+
+.saved-card div {
+  min-width: 220px;
+}
+
+.saved-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.small-btn {
+  background: #ff6f3c;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.small-btn:hover {
+  opacity: 0.95;
+}
+
 /* Card Styles */
 .cards-grid {
   display: flex;
@@ -159,6 +282,20 @@ h1 {
 .movie-overview p {
   margin: 0.5rem 0 0 0;
   color: #555;
+}
+
+.movie-link {
+  margin-top: 0.75rem;
+}
+
+.movie-link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.movie-link a:hover {
+  text-decoration: underline;
 }
 
 /* Button and Loading Styles */

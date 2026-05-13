@@ -64,6 +64,11 @@ const MovieCard = ({ movie }) => {
           <span className="label">📖 Overview:</span>
           <p>{movie.overview}</p>
         </div>
+        {movie.tmdbUrl && (
+          <div className="movie-link">
+            <a href={movie.tmdbUrl} target="_blank" rel="noreferrer">View details on TMDB</a>
+          </div>
+        )}
       </div>
     </div>
   );
